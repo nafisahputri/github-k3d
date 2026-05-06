@@ -1,4 +1,4 @@
-name: Build, Push and Deploy to K3D
+name: Build, Push and Deploy to K2D
 run-name: Build, Push and Deploy to KD
 on: [push]
 env:
